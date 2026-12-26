@@ -20,7 +20,7 @@ Defines the four independent verification questions, institution-scoped invitati
 
 ## 3. Authority References
 
-`TAMS-GOV-U25-003 v1.1` (Controlled Reconstruction — Owner-approved decisions `OP-01`, `OP-02`, `OP-03`, `B-01`, `B-02`); `D-25` (Google Sign-In); companion drafts `IAAC-001 v0.2-DRAFT (Rev 4)`, `LAC-001 v0.2-DRAFT`.
+`TAMS-GOV-U25-003 v1.1` (Controlled Reconstruction — Owner-approved decisions `OP-01`, `OP-02`, `OP-03`, `B-01`, `B-02`); `D-25` (Google Sign-In); companion drafts `IAAC-001 v0.2-DRAFT (Rev 5)`, `LAC-001 v0.2-DRAFT`.
 
 ## 4. Definitions & Terminology
 

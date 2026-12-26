@@ -77,6 +77,6 @@ All **8** open items remain unresolved and are cataloged in [TAMS_STAGE_2C_4_OWN
 ## 6. Final Readiness Assessment & Repository Integrity
 
 - **Status:** **`READY FOR OWNER REVIEW WITH DOCUMENTED CONDITIONS`**
-  - *Rationale:* All 3 contracts are mutually consistent across all 12 core areas, all 27 requirements and 31 tests reconcile with zero duplicates, and all 8 open items remain strictly preserved. Conditions are strictly the 3 minor non-material doc refs (`DR-01`–`DR-03`) and the 8 open Owner/technical items.
+  - *Rationale:* All 3 contracts are mutually consistent across all 12 core areas, all 27 requirements and 31 tests reconcile with zero duplicates, **`DR-01: CLOSED`**, **`DR-02: CLOSED`**, **`DR-03: PRESERVED / MITIGATED`** (historical pre-`F01` body retained with `F01` addendum), and all **8** open Owner/technical decisions remain strictly preserved.
 - **Package purpose (`F-05`):** Submitted for **Owner Review** only — does **not** imply final governance approval, implementation authorization, Phase 0B/Phase 1 authorization, billing, or real student data use.
 - **Repository:** PR branch `documentation/stage-2c-contracts` (base `main` @ `c19351500aecfd7bcfa88c562b36689b478abe32` unchanged). Zero code, schema, config, runtime tests, or unrelated tracked files modified.

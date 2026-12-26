@@ -9,7 +9,7 @@
 
 ## 1. Cross-Contract Decision & Concept Traceability Matrix
 
-| Decision / Concept | `IAAC-001 v0.2-DRAFT (Rev 4)` | `VBAC-001 v0.2-DRAFT (Rev 3)` | `LAC-001 v0.2-DRAFT` | Status |
+| Decision / Concept | `IAAC-001 v0.2-DRAFT (Rev 5)` | `VBAC-001 v0.2-DRAFT (Rev 3)` | `LAC-001 v0.2-DRAFT` | Status |
 |---|---|---|---|---|
 | `D-25` Google Sign-In | `IAAC-R02` | — *(ref: `IAAC-R02`; `VBAC-R04` covers exact invite matching, not Google Sign-In)* | — | Aligned |
 | `F-01` Parent external identity | `IAAC-R03` (L3), `R06` | `VBAC-R01` | §7 matrix | Aligned |
@@ -68,7 +68,7 @@
 
 ## 3. Complete Requirement-to-Test Traceability Matrix (27 / 27 Normative Requirements; 31 Unique Tests)
 
-> **HTTP Status-Code Disclaimer (`XC-04` — ref `IAAC-001 v0.2-DRAFT (Rev 4)` §8.2):** Any HTTP status codes shown below (`401`, `403`, `404`, `409`, `423`, `503`) are **illustrative implementation recommendations only**, pending runtime validation. Normative security outcomes are: unauthorized requests denied, zero unauthorized data returned, non-disclosure of cross-tenant record existence, no bypass via alternate paths, and fail-closed on errors. **Zero tests have been executed or passed.**
+> **HTTP Status-Code Disclaimer (`XC-04` — ref `IAAC-001 v0.2-DRAFT (Rev 5)` §8.2):** Any HTTP status codes shown below (`401`, `403`, `404`, `409`, `423`, `503`) are **illustrative implementation recommendations only**, pending runtime validation. Normative security outcomes are: unauthorized requests denied, zero unauthorized data returned, non-disclosure of cross-tenant record existence, no bypass via alternate paths, and fail-closed on errors. **Zero tests have been executed or passed.**
 
 | Contract | Req ID | Test ID | Positive Scenario | Positive Expected Result | Negative / Abuse Scenario | Negative Expected Result | Evidence for PASS / FAIL | Execution Status |
 |---|---|---|---|---|---|---|---|---|
