@@ -1,7 +1,7 @@
 # TAMS Stage 2C.3.3 — Targeted Validation Correction Report
 
 **Status:** `CORRECTIONS COMPLETE — READY FOR INDEPENDENT REVIEW`  
-**Artifact Directory (non-repository):** `/Users/user/.gemini/antigravity/brain/80a2c874-eabf-4a51-b9ec-64247667fa00/`  
+**Repository Location:** `docs/governance/owner-review/STAGE_2C_3_3_CORRECTION_REPORT.md` *(original pre-integration source: non-repository Stage 2C review artifact directory)*  
 **Date:** 2026-12-27  
 **Boundary Notice:** Documentation-only. Zero Owner approval claimed, zero runtime verification claimed, zero repository integration performed.
 
@@ -51,8 +51,8 @@
 
 ## 5. Repository Integrity Verification
 
-- **Git repository (`/Users/user/tams-platform-v2`):** `main` @ `c19351500aecfd7bcfa88c562b36689b478abe32` (unchanged); `git diff --stat` empty; `git diff --cached --stat` empty; `untracked=20` (unchanged).
-- **Modified non-repo artifacts:** [VBAC-001_v0.2-DRAFT.md](file:///Users/user/.gemini/antigravity/brain/80a2c874-eabf-4a51-b9ec-64247667fa00/VBAC-001_v0.2-DRAFT.md) (`0.2-DRAFT (Rev 3)`), [STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md](file:///Users/user/.gemini/antigravity/brain/80a2c874-eabf-4a51-b9ec-64247667fa00/STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md), and this report.
+- **Git repository baseline at Stage 2C.3.3 preparation:** `main` @ `c19351500aecfd7bcfa88c562b36689b478abe32` (unchanged during drafting; subsequently integrated into branch `documentation/stage-2c-contracts` for PR #1 Owner Review).
+- **Modified pre-integration review artifacts:** [VBAC-001_v0.2-DRAFT.md](./VBAC-001_v0.2-DRAFT.md) (`0.2-DRAFT (Rev 3)`), [STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md](./STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md), and this report.
 
 **Final Status: `CORRECTIONS COMPLETE — READY FOR INDEPENDENT REVIEW`**
 
@@ -60,7 +60,7 @@
 
 ## Addendum — `TAMS-GOV-DOC-REVIEW-2C.3.3-F01` Follow-up (`DR-03`)
 
-Following the initial Stage 2C.3.3 correction report above, three follow-up edits were applied to [STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md](file:///Users/user/.gemini/antigravity/brain/80a2c874-eabf-4a51-b9ec-64247667fa00/STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md) (which is the **authoritative latest version**):
+Following the initial Stage 2C.3.3 correction report above, three follow-up edits were applied to [STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md](./STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md) (which is the **authoritative latest version**):
 
 1. **`TC-L-05` Review vs. Reminder:** Separated Administrator-completed documented case reviews (≤ 24h, every 24h, special eval at 72h) from dashboard/in-app reminders (`reminder ≠ completed review`; zero scheduler).
 2. **`ACTIVE → SUSPENDED` Failure Behavior:** Split into authz failure, transaction/state-write failure, audit-write failure (all `stays ACTIVE` without un-audited mutation), and the **unresolved technical/governance question** (`PACK` §7 #8) regarding temporary out-of-band access restriction during active safeguarding risk when persistence fails.

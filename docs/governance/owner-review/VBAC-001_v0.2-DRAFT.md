@@ -8,7 +8,7 @@
 | **Version** | `0.2-DRAFT (Rev 3)` *(aligned with §13 Change History; document revision ID only)* |
 | **Document Status** | `DRAFT SPECIFICATION — CORRECTED, PENDING OWNER REVIEW` |
 | **Repository Reference** | `miwahyudi/tams-platform-v2` (`main` @ `c19351500aecfd7bcfa88c562b36689b478abe32`) |
-| **Artifact Location** | Non-repository artifact directory *(zero repository files modified)* |
+| **Repository Location** | `docs/governance/owner-review/VBAC-001_v0.2-DRAFT.md` *(original pre-integration source: non-repository Stage 2C review artifact directory)* |
 | **Runtime Status** | `NOT IMPLEMENTED / NOT VERIFIED` |
 | **Last Updated** | 2026-12-26 |
 

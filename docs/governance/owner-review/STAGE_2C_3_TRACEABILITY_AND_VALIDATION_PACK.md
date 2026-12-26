@@ -2,7 +2,7 @@
 
 **Document Status:** `DRAFT SPECIFICATION — CORRECTED, PENDING OWNER REVIEW`  
 **Repository Baseline:** `miwahyudi/tams-platform-v2` (`main` @ `c19351500aecfd7bcfa88c562b36689b478abe32`)  
-**Artifact Location:** Non-repository artifact directory *(zero repository files modified)*  
+**Repository Location:** `docs/governance/owner-review/STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md` *(original pre-integration source: non-repository Stage 2C review artifact directory)*  
 **Runtime / Test Status:** `SPECIFICATION ONLY — 0 TESTS EXECUTED`
 
 ---
@@ -24,7 +24,7 @@
 | `C-03` Account suspend keeps valid `ACTIVE` link | `IAAC-R05` | — | `LAC-R02`, `R03` | Aligned |
 | Four authorization layers (exact names) | `IAAC-R03` | — | — | Aligned |
 | Firebase `uid` & verified email | `IAAC-R01`, `R02` | `VBAC-R01`, `R04` | — | Aligned |
-| Tenant isolation | `IAAC-R03` (L2), `R04` | `VBAC-R02` | — *(note: `LAC-R08` is sensitive evidence access logging, not normative tenant isolation)* | Aligned |
+| Tenant isolation (`1 NPSN = 1 institution = 1 tenant`; internal stable `tenantId`) | `IAAC-R03` (L2), `R04` | `VBAC-R02` | — *(note: `LAC-R08` is sensitive evidence access logging, not normative tenant isolation)* | Aligned *(DB topology open under `O-13`)* |
 | Invitation uniqueness `(institution, child, intendedAccount)` | — | `VBAC-R02` *(normative source)* | — *(consolidated transition representation in Pack §2)* | Aligned |
 | Parent Link & Account lifecycles | §6 ref | §6 ref | `LAC-R01`, §2 | Aligned |
 | Seven audit categories (1 per event + `correlation_id`) | — | — | `LAC-R06`, `R07` | Aligned |
@@ -162,6 +162,6 @@
 
 ## 8. Read-Only Verification Statement
 
-Zero repository files were created, edited, renamed, deleted, staged, or committed. All Stage 2C.3 / 2C.3.3 artifacts reside exclusively in the non-repository conversation artifact directory (`/Users/user/.gemini/antigravity/brain/80a2c874-eabf-4a51-b9ec-64247667fa00/`).
+Zero tracked repository files outside `docs/governance/owner-review/` were modified during integration. Original Stage 2C.3 / 2C.3.3 review drafts originated in a non-repository artifact directory before PR #1 integration.
 
 `STAGE 2C.3.3 CORRECTION OUTPUT — PENDING INDEPENDENT REVIEW`

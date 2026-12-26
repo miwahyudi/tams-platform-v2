@@ -2,7 +2,7 @@
 
 **Task ID:** `TAMS-GOV-DOC-CONSOLIDATION-2C.4`  
 **Final Status:** **`READY FOR OWNER REVIEW WITH DOCUMENTED CONDITIONS`**  
-**Artifact Directory (non-repository):** `/Users/user/.gemini/antigravity/brain/80a2c874-eabf-4a51-b9ec-64247667fa00/`  
+**Repository Location:** `docs/governance/owner-review/TAMS_STAGE_2C_4_CONTRACT_CONSOLIDATION_REPORT.md` *(original pre-integration source: non-repository Stage 2C review artifact directory)*  
 **Repository Baseline:** `miwahyudi/tams-platform-v2` (`main` @ `c19351500aecfd7bcfa88c562b36689b478abe32`)  
 **Date:** 2026-12-27
 
@@ -14,7 +14,7 @@
 
 | # | Artifact | Lines | SHA-256 (prefix) | Version / Status Header |
 |---:|---|---:|---|---|
-| 1 | `IAAC-001_v0.2-DRAFT.md` | 165 | `b98e211b8df1ec58` | `0.2-DRAFT (Rev 4)` / `DRAFT SPECIFICATION — CORRECTED, PENDING OWNER REVIEW` |
+| 1 | `IAAC-001_v0.2-DRAFT.md` | 166 | *(updated in PR #1 `F-01`)* | `0.2-DRAFT (Rev 5)` / `DRAFT SPECIFICATION — CORRECTED, PENDING OWNER REVIEW` |
 | 2 | `VBAC-001_v0.2-DRAFT.md` | 100 | `e54065d45b0fa5b7` | `0.2-DRAFT (Rev 3)` / `DRAFT SPECIFICATION — CORRECTED, PENDING OWNER REVIEW` |
 | 3 | `LAC-001_v0.2-DRAFT.md` | 121 | `dc950ab2fa3426cd` | `0.2-DRAFT` / `DRAFT SPECIFICATION — CORRECTED, PENDING OWNER REVIEW` |
 | 4 | `STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md` | 167 | `faf73714ceea8781` | Latest `F01` version / `STAGE 2C.3.3 CORRECTION OUTPUT — PENDING INDEPENDENT REVIEW` |
@@ -59,9 +59,9 @@
 
 | ID | Severity | File & Section | Finding | Proposed Minimal Action (When Authorized) |
 |---|---|---|---|---|
-| **`DR-01`** | LOW | `IAAC-001_v0.2-DRAFT.md` §3; `LAC-001_v0.2-DRAFT.md` §3 | Still cite `VBAC-001 v0.2-DRAFT` instead of `VBAC-001 v0.2-DRAFT (Rev 3)`. | Update cross-ref strings during next doc-sync pass. |
-| **`DR-02`** | LOW | `IAAC-001`, `VBAC-001`, `LAC-001` Governance Notice (~line 15) | Still mention *"Stage 2C.3.1 validation"* (predating Stage 2C.3.3/2C.4 consolidation). | Refresh notice wording during Owner-approved baseline copy. |
-| **`DR-03`** | LOW | `STAGE_2C_3_3_CORRECTION_REPORT.md` | Written prior to `TAMS-GOV-DOC-REVIEW-2C.3.3-F01` edits (`TC-L-05` split, `ACTIVE → SUSPENDED` failure split + §7 #8, updated final line in `PACK`). | Treat `STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md` (`F01`) as authoritative latest version. |
+| **`DR-01`** | LOW | `IAAC-001_v0.2-DRAFT.md` §3; `LAC-001_v0.2-DRAFT.md` §3 | Previously cited `VBAC-001 v0.2-DRAFT` instead of `VBAC-001 v0.2-DRAFT (Rev 3)`. | **CLOSED (verified in committed files)** — both files now cite `VBAC-001 v0.2-DRAFT (Rev 3)`. |
+| **`DR-02`** | LOW | `IAAC-001`, `VBAC-001`, `LAC-001` Governance Notice (~line 15) | Previously referenced *"Stage 2C.3.1 validation"*. | **CLOSED (verified in committed files)** — all three notices now use Stage 2C.3.3 correction / independent-review terminology. |
+| **`DR-03`** | LOW | `STAGE_2C_3_3_CORRECTION_REPORT.md` | Initial body written prior to `TAMS-GOV-DOC-REVIEW-2C.3.3-F01` edits (`TC-L-05` split, `ACTIVE → SUSPENDED` failure split + §7 #8, updated final line in `PACK`). | **PRESERVED / MITIGATED** — historical pre-`F01` body retained with `F01` addendum; treat `STAGE_2C_3_TRACEABILITY_AND_VALIDATION_PACK.md` as authoritative latest version. |
 
 *Zero material contract contradictions found.*
 
@@ -69,7 +69,7 @@
 
 ## 5. Unresolved Items Preserved
 
-All **8** open items remain unresolved and are cataloged in [TAMS_STAGE_2C_4_OWNER_DECISION_REGISTER.md](file:///Users/user/.gemini/antigravity/brain/80a2c874-eabf-4a51-b9ec-64247667fa00/TAMS_STAGE_2C_4_OWNER_DECISION_REGISTER.md):
+All **8** open items remain unresolved and are cataloged in [TAMS_STAGE_2C_4_OWNER_DECISION_REGISTER.md](./TAMS_STAGE_2C_4_OWNER_DECISION_REGISTER.md):
 `G0-01B.1`, `G0-01B.2`, `G0-01B.3`, `O-10`, `O-13`, `U25-004`, `U25-006`, and the **`ACTIVE → SUSPENDED` persistence-failure safeguarding question** (`PACK` §7 #8).
 
 ---
@@ -78,4 +78,5 @@ All **8** open items remain unresolved and are cataloged in [TAMS_STAGE_2C_4_OWN
 
 - **Status:** **`READY FOR OWNER REVIEW WITH DOCUMENTED CONDITIONS`**
   - *Rationale:* All 3 contracts are mutually consistent across all 12 core areas, all 27 requirements and 31 tests reconcile with zero duplicates, and all 8 open items remain strictly preserved. Conditions are strictly the 3 minor non-material doc refs (`DR-01`–`DR-03`) and the 8 open Owner/technical items.
-- **Repository (`/Users/user/tams-platform-v2`):** Verified read-only — branch `main`, HEAD `c19351500aecfd7bcfa88c562b36689b478abe32`, `git diff --stat` empty, `git diff --cached --stat` empty, `untracked=20`. Zero repository edits, staging, commit, push, runtime tests, implementation, or real student data.
+- **Package purpose (`F-05`):** Submitted for **Owner Review** only — does **not** imply final governance approval, implementation authorization, Phase 0B/Phase 1 authorization, billing, or real student data use.
+- **Repository:** PR branch `documentation/stage-2c-contracts` (base `main` @ `c19351500aecfd7bcfa88c562b36689b478abe32` unchanged). Zero code, schema, config, runtime tests, or unrelated tracked files modified.
